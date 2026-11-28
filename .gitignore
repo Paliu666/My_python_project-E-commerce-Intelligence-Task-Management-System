@@ -1,2 +1,3 @@
-C:\Users\USER\VS PyProjects\My_project_Liushuk\venv
-C:\Users\USER\VS PyProjects\My_project_Liushuk\requirements.txt
+/venv/
+/.vscode/
+/__pycache__/
